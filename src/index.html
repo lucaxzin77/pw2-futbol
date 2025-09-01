@@ -7,7 +7,7 @@
 <body>
     <div id="conteudo"></div>
     <script>
-        fetch('clube/listar.html')
+              fetch('clube/listar.html')
             .then(response => response.text())
             .then(dados_texto => {
                 const conteudo = document.getElementById('conteudo');
@@ -29,7 +29,6 @@
             .catch(error => {
                 document.getElementById('conteudo').innerText = 'Erro ao carregar o conteúdo.';
             });
-
 
     </script>
 </body>

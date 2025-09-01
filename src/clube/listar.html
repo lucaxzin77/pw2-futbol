@@ -42,7 +42,7 @@
                         'Accept': 'application/json' // Indica que esperamos resposta em JSON
                     }
                 }
-                const resposta = await fetch(`clube/listar.php?search=${search}`, headOptionsHttp);
+                const resposta = await fetch(`clube/index.php?search=${search}`, headOptionsHttp);
                 
                  // Verifica se a resposta está OK (status 200–299)
                 if (!resposta.ok) {
@@ -71,7 +71,7 @@
         function renderizarClubes(clubes=[]) {
             const corpoTabela = document.getElementById("listaDeClubes");
             if(clubes.length==0){
-                corpoTabela.innerHTML = `<tr><td colspan="4">Nenhum resultado encontrado!!!</td></tr>`
+                corpoTabela.innerHTML = `<tr><td colspan="4">Nenhum resultado encontrado!</td></tr>`
                 return;
             }
             corpoTabela.innerHTML = clubes.map(clube => `
